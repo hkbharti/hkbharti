@@ -40,58 +40,75 @@ backend_stack: Java, Spring Boot, PostgreSQL
 <tr>
 <td width="50%" valign="top">
 
-### [The Life Library](https://github.com/hkbharti/TheLifeLibrary)
+### 📚 [The Life Library](https://github.com/hkbharti/TheLifeLibrary)
 
-> Full-stack developer workspace
+> Full-stack developer knowledge workspace
 
-A workspace for publishing technical notes, browsing examples, and tracking practice.
+A personal workspace for publishing technical notes, finding code examples, and tracking reading and practice.
 
-- Next.js App Router with a searchable vault and individual note pages
-- Spring Boot API for published notes, backed by PostgreSQL and Flyway
-- Local sample content for running the frontend independently
+**Architecture highlights**
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4C7F23?style=flat-square&logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+- Next.js App Router serves the overview, searchable vault, individual note pages, bookshelf, and practice chart.
+- Spring Boot exposes REST endpoints for the public profile and published notes.
+- PostgreSQL stores notes, and Flyway manages schema migrations.
+- The frontend uses local examples when the API URL is unset, so it can run on its own.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-568828?style=flat-square&logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
-### [CPU Scheduling Visualizer](https://github.com/hkbharti/cpu_scheduling_algo_visualizer)
+### ⏱️ [CPU Scheduling Visualizer](https://github.com/hkbharti/cpu_scheduling_algo_visualizer)
 
-> Operating systems visualization
+> Interactive operating systems simulator
 
-An interactive project for exploring how CPU scheduling algorithms order processes.
+A browser-based simulator for comparing how different scheduling policies affect when a process runs and how long it waits.
 
+**Architecture highlights**
 
+- An editable process table supplies arrival and burst times, with a configurable time quantum for Round Robin.
+- A JavaScript scheduler simulates FCFS, shortest-job-first, and Round Robin, recording ready-queue changes at each step.
+- Google Charts renders Gantt and timeline views from the simulated schedule.
+- A results table reports per-process and average completion, turnaround, waiting, and response times.
 
-
+![JavaScript](https://img.shields.io/badge/JavaScript-8A6500?style=flat-square&logo=javascript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-C33D20?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white) ![Google Charts](https://img.shields.io/badge/Google%20Charts-4285F4?style=flat-square&logo=google&logoColor=white)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [ML Preprocessing CLI](https://github.com/hkbharti/ml_preprocessing_cli)
+### 🧰 [ML Preprocessing CLI](https://github.com/hkbharti/ml_preprocessing_cli)
 
-> Command-line data preparation
+> Interactive command-line tool for tabular data
 
-A Python CLI project for preparing datasets for machine learning.
+A Python CLI for inspecting and transforming CSV datasets before using them in machine learning experiments.
 
-- Uses pandas for tabular data and scikit-learn for preprocessing.
+**Architecture highlights**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit-learn-BF5913?style=flat-square&logo=scikitlearn&logoColor=white)
+- The input module loads CSV data into a pandas DataFrame and normalizes column names.
+- A menu lets users select and exclude the target column before applying transformations to the feature data.
+- Separate modules handle dataset summaries, missing values, categorical encoding, feature scaling, and outlier removal.
+- The working dataset can be exported to CSV, and the CLI includes a preprocessing log and report view.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit-learn-A34B13?style=flat-square&logo=scikitlearn&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
-### [Vehicle Tracking Model](https://github.com/hkbharti/vehicle_tracking_model)
+### 🚗 [Vehicle Tracking Model](https://github.com/hkbharti/vehicle_tracking_model)
 
-> Computer vision experiment
+> Notebook experiments for vehicle detection and counting
 
-A deep learning project that tracks and counts vehicles.
+A collection of computer vision notebooks that explore how to detect vehicles in footage, track them across frames, and count them.
 
+**Architecture highlights**
 
+- A YOLOv5 notebook explores vehicle detection and counting on video.
+- A separate YOLOv8 experiment pairs detections with DeepSORT to maintain object identities across frames.
+- The Colab tracking notebook uses OpenCV as part of its video-processing stack and runs against an upstream YOLOv8–DeepSORT implementation.
 
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-AD4300?style=flat-square&logo=jupyter&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-5233DD?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-3B54CB?style=flat-square&logo=opencv&logoColor=white)
 
 </td>
 </tr>
