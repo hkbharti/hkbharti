@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" alt="Hrishikesh Bharti — Full-stack development, developer tools, and applied ML" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:0e3a2f,100:0d1117&amp;height=195&amp;section=header&amp;text=Hrishikesh%20Bharti&amp;fontSize=49&amp;fontColor=00ff88&amp;fontAlignY=38&amp;desc=Full-stack%20development%20%C2%B7%20Developer%20tools%20%C2%B7%20Applied%20ML&amp;descAlignY=63&amp;descSize=15" />
+<img width="100%" alt="Hrishikesh Bharti — Java backend development, REST APIs, and CI/CD" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:0e3a2f,100:0d1117&amp;height=195&amp;section=header&amp;text=Hrishikesh%20Bharti&amp;fontSize=49&amp;fontColor=00ff88&amp;fontAlignY=38&amp;desc=Java%20Backend%20Development%20%C2%B7%20REST%20APIs%20%C2%B7%20CI%2FCD&amp;descAlignY=63&amp;descSize=15" />
 
-<a href="https://github.com/hkbharti"><img alt="Building The Life Library and exploring developer tools and applied machine learning" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=20&amp;color=00B878&amp;center=true&amp;vCenter=true&amp;width=570&amp;lines=Building+The+Life+Library;Next.js+%2B+Spring+Boot;Developer+tools+%26+applied+ML" /></a>
+<a href="https://github.com/hkbharti"><img alt="Java backend development, Spring Boot REST APIs, and CI/CD automation" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=20&amp;color=00B878&amp;center=true&amp;vCenter=true&amp;width=570&amp;lines=Java+Backend+Development;Spring+Boot+REST+APIs;CI%2FCD+Automation" /></a>
 
 [![Profile views](https://komarev.com/ghpvc/?username=hkbharti&style=for-the-badge&color=059669&label=PROFILE+VIEWS)](https://github.com/hkbharti)
 [![Featured project: The Life Library](https://img.shields.io/badge/Featured%20project-The%20Life%20Library-059669?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white)](https://github.com/hkbharti/TheLifeLibrary)
@@ -16,11 +16,28 @@
 ```yaml
 name: Hrishikesh Bharti
 handle: hkbharti
-focus: Full-stack development, developer tools, applied ML
-featured_project: The Life Library
-web_stack: Next.js, React, TypeScript
-backend_stack: Java, Spring Boot, PostgreSQL
+role: Associate Software Engineer
+company: Tata Consultancy Services
+focus: Java backend services, REST APIs, and CI/CD
+education: B.Tech in Computer Science, Lovely Professional University (2024)
+featured_projects: [The Life Library, CPU Scheduling Visualizer v2]
 ```
+
+---
+
+## `$ cat experience.log`
+
+**Associate Software Engineer · Tata Consultancy Services**  
+*Aug 2024 – Present*
+
+- Optimized production Java services for a banking application and developed archival features for long-term retention of bank records.
+- Automated deployment tasks with Bash, reducing manual deployment effort by 40%.
+- Streamlined Jenkins CI/CD workflows, accelerating release cycles by 30%.
+
+**Software Development Intern · MetaBrix Labs**  
+*Nov 2023 – Mar 2024*
+
+- Built full-stack web testing tools that reduced environment setup time by 40% and expanded automated test coverage.
 
 ---
 
@@ -31,6 +48,13 @@ backend_stack: Java, Spring Boot, PostgreSQL
 <img alt="Java, Spring, Python, TypeScript, React, Next.js, Node.js, PostgreSQL, Docker, Jenkins, and Git" src="https://skillicons.dev/icons?i=java,spring,py,ts,react,nextjs,nodejs,postgres,docker,jenkins,git&amp;theme=dark&amp;perline=6" />
 
 </div>
+
+| Area | Tools |
+| --- | --- |
+| Backend and testing | Java 21, Spring Boot, REST APIs, JDBC, Maven, JUnit |
+| Data | SQL, PostgreSQL, MySQL, Oracle Database, Flyway |
+| Delivery | Bash, Git, Jenkins, Docker, Linux |
+| Web and scripting | Next.js, React, TypeScript, JavaScript, HTML, CSS, Python |
 
 ---
 
@@ -44,13 +68,15 @@ backend_stack: Java, Spring Boot, PostgreSQL
 
 > Full-stack developer knowledge workspace
 
-A personal workspace for publishing technical notes, finding code examples, and tracking reading and practice.
+A personal workspace for showcasing projects, publishing technical notes and code examples, and tracking reading and coding practice.
+
+[Live demo](https://thelifelibrary-web.onrender.com/)
 
 **Architecture highlights**
 
 - Next.js App Router serves the overview, searchable vault, individual note pages, bookshelf, and practice chart.
-- Spring Boot exposes REST endpoints for the public profile and published notes.
-- PostgreSQL stores notes, and Flyway manages schema migrations.
+- Spring Boot REST endpoints use JDBC to list and retrieve published notes from PostgreSQL. Drafts and scheduled notes stay out of public responses.
+- Flyway manages PostgreSQL schema migrations.
 - The frontend uses local examples when the API URL is unset, so it can run on its own.
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-568828?style=flat-square&logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -58,20 +84,29 @@ A personal workspace for publishing technical notes, finding code examples, and 
 </td>
 <td width="50%" valign="top">
 
-### ⏱️ [CPU Scheduling Visualizer](https://github.com/hkbharti/cpu_scheduling_algo_visualizer)
+### ⏱️ CPU Scheduling Visualizer
 
-> Interactive operating systems simulator
+> Interactive comparison of CPU scheduling policies
 
-A browser-based simulator for comparing how different scheduling policies affect when a process runs and how long it waits.
+**[Version 2 · Java 21 and Spring Boot](https://github.com/hkbharti/cpu_scheduling_algo_visualizer/tree/v2)** · [Live demo](https://cpu-scheduling-visualizer-v2.onrender.com/)
+
+Compare six scheduling policies on the same workload, then step through the decisions behind each result.
 
 **Architecture highlights**
 
-- An editable process table supplies arrival and burst times, with a configurable time quantum for Round Robin.
-- A JavaScript scheduler simulates FCFS, shortest-job-first, and Round Robin, recording ready-queue changes at each step.
-- Google Charts renders Gantt and timeline views from the simulated schedule.
-- A results table reports per-process and average completion, turnaround, waiting, and response times.
+- A Java 21 simulation engine models FCFS, SJF, SRTF, Round Robin, Priority, and Multilevel Queue scheduling, including preemption and context-switch overhead.
+- The Spring Boot REST API returns timeline intervals, waiting, response, and turnaround metrics, plus an ordered event trace for replay.
+- The browser UI aligns Gantt charts on a shared time scale and supports guided experiments, quantum comparisons, and JSON workload import and export.
+- Maven and JUnit cover engine and API behavior. Jenkins builds and smoke-tests the Docker image, and Spring Boot Actuator provides a health endpoint.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-8A6500?style=flat-square&logo=javascript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-C33D20?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white) ![Google Charts](https://img.shields.io/badge/Google%20Charts-4285F4?style=flat-square&logo=google&logoColor=white)
+**[Original version · Browser-based JavaScript](https://github.com/hkbharti/cpu_scheduling_algo_visualizer/tree/main)**
+
+**Architecture highlights**
+
+- Runs the simulator directly in the browser. An editable process table supplies arrival times, burst times, and the Round Robin quantum.
+- A JavaScript scheduler records ready-queue changes. Google Charts renders Gantt and timeline views alongside per-process metrics.
+
+![Java 21](https://img.shields.io/badge/Java%2021-B07219?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-568828?style=flat-square&logo=springboot&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-8A6500?style=flat-square&logo=javascript&logoColor=white)
 
 </td>
 </tr>
@@ -136,13 +171,15 @@ A collection of computer vision notebooks that explore how to detect vehicles in
 
 ```json
 {
-  "github": "https://github.com/hkbharti"
+  "github": "https://github.com/hkbharti",
+  "linkedin": "https://linkedin.com/in/rishikesh-bharti"
 }
 ```
 
 <div align="center">
 
 [![GitHub: hkbharti](https://img.shields.io/badge/GitHub-hkbharti-059669?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white)](https://github.com/hkbharti)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/rishikesh-bharti)
 [![Public repositories](https://img.shields.io/badge/Browse-Public%20repositories-0e7490?style=for-the-badge&labelColor=0d1117)](https://github.com/hkbharti?tab=repositories)
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:0e3a2f,100:0d1117&amp;height=100&amp;section=footer" />
